@@ -53,7 +53,7 @@ description: 读取并解析项目中的 AGENTS.md 文件，提取规则约束�
 
 如果检测到 `~/workspace/my-skills/AGENTS.md`：
 
-1. **Skill 主目录**: 使用 `/Users/shi/.agents/skills`
+1. **Skill 主目录**: 使用 `<skills-root>`
 2. **同步脚本**: 执行 `scripts/sync-skills-to-hermes.py` 保持 Hermes 同步
 3. **监控**: 可选启动 `scripts/watch-skills.sh` 自动监控
 
